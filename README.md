@@ -18,16 +18,17 @@ Other keyboards are untested; please open an issue to say how yours went. Needs 
 
 ## Install
 
+Paste this into Terminal:
+
 ```sh
-git clone https://github.com/fohlarbee/mac-keyboard-backlight.git
-cd mac-keyboard-backlight
-./install.sh
+git clone https://github.com/fohlarbee/mac-keyboard-backlight.git && cd mac-keyboard-backlight && ./install.sh
 ```
 
-macOS then asks you to allow **backlight** in *System Settings > Privacy & Security > Input
-Monitoring*. The keyboard lights up about 10 seconds after you do.
+Then allow **backlight** in *System Settings > Privacy & Security > Input Monitoring* when the page
+opens. The keyboard lights up about 10 seconds later, and the program starts by itself at every login.
 
-If you are told Apple's Command Line Tools are missing, run `xcode-select --install` first.
+The Mac needs Apple's free Command Line Tools. If they are missing, macOS or the installer tells you;
+run `xcode-select --install`, then try again.
 
 ## Use
 
